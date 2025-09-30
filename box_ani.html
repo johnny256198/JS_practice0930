@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Moving Animation</title>
+    <style>
+        #box {
+            width: 50px;
+            height: 50px;
+            background-color: tomato;
+            position: relative;
+            left: 0;
+            top: 0;
+            transition: left 0.5s ease, top 0.5s ease; /*left와 top 모두 애니메이션 적용 */
+        }
+    </style>
+</head>
+<body>
+    <h2>Box Moving 예제</h2>
+
+    <button id="moveBtn">박스 이동</button>
+    <br><br>
+
+    <div id="box"></div>
+
+    <script>
+        const box = document.getElementById('box');
+        const btn = document.getElementById('moveBtn');
+        let moved = false;
+
+        btn.addEventListener('click', () => {
+            if(!moved) {
+                box.style.left = '300px';
+                box.style.top = '200px';
+                moved = true;
+            } else {
+                box.style.left = '0';
+                box.style.top = '0';
+                moved = false;
+            }
+        });
+    </script>
+</body>
+</html>

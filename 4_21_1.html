@@ -1,0 +1,10 @@
+<script>
+    let count=0, ch;
+    ch = prompt("임의키(종료는 'q') 입력)) : ")
+    while(ch != 'q') {
+        count +=1;
+        confirm(`${count}: ${ch}키를 눌렀습니다!`);
+        ch = prompt("임의키(종료는 'q') 입력)) : ")
+    }
+    document.write("while문을 종료합니다.")
+</script>

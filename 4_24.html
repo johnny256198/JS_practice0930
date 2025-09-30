@@ -1,0 +1,31 @@
+<script>
+    while(true) {
+        ch = prompt(`
+        === 메뉴화면 ===
+         (1) 3_12.html
+         (2) 3_13.html
+         (3) 4_12.html
+         (4) 4_21_1.html
+         (q) 종  료
+         ===============
+         메뉴를 선택하세요(1, 2, 3, 4, q): `).trim();
+         if(ch=='1') {
+            location.href = "3_12.html";
+            break;
+         } else if (ch=='2') {
+            location.href = "3_13.html";
+            break;
+         } else if (ch=='3') {
+            location.href = "4_12.html";
+            break;
+         } else if (ch=='4') {
+            location.href = "4_21_1.html";
+            break;
+         } else if (ch=='q') {
+            break; //메뉴화면종료
+         } else {
+            confirm("1, 2, 3, 4, q를 선택해야 함. 다시 선택해주세요!");
+         }
+    }
+    document.write("메뉴 화면을 종료합니다!");
+</script>
